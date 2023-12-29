@@ -5,8 +5,8 @@ New item attributes for the Attribute Filter, in addition to those already in Cr
 - Item has X max durability
 - Item stacks to X
 
-## ![sequenced_gearshift](https://github.com/hlysine/create_connected/assets/25472513/4cada935-442c-44ac-908f-15e5d54f8b31) New Sequenced Gearshift Instructions
-New instructions for Sequenced Gearshift
+## ![sequenced_gearshift](https://github.com/hlysine/create_connected/assets/25472513/4cada935-442c-44ac-908f-15e5d54f8b31) Sequenced Gearshift Instructions
+New instructions for the Sequenced Gearshift
 - Turn until new redstone pulse
 - Turn for time
 
