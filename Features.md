@@ -5,10 +5,14 @@ New item attributes for the Attribute Filter, in addition to those already in Cr
 - Item has X max durability
 - Item stacks to X
 
+![attribute_filter_menu](https://github.com/hlysine/create_connected/assets/25472513/00c99adf-e8f8-48c2-b0e2-340b24fe99be)
+
 ## ![sequenced_gearshift](https://github.com/hlysine/create_connected/assets/25472513/4cada935-442c-44ac-908f-15e5d54f8b31) Sequenced Gearshift Instructions
 New instructions for the Sequenced Gearshift
 - Turn until new redstone pulse
 - Turn for time
+
+![sequenced_gearshift_menu](https://github.com/hlysine/create_connected/assets/25472513/d8030823-5f80-4ccd-9dc5-3f769ff2a50c)
 
 ## ![encased_chain_cogwheel](https://github.com/hlysine/create_connected/assets/25472513/432557f3-02df-486d-94a6-836e0b1762c4) Encased Chain Cogwheel
 An encased chain drive with an additional cogwheel for connectivity
