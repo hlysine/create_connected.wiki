@@ -1,4 +1,4 @@
-New blocks/items added by Create: Connected. Most of these can be toggled via the Feature Toggle.
+> New blocks/items added by Create: Connected. Most of these can be toggled via the Feature Toggle.
 
 ## ![encased_chain_cogwheel](https://github.com/hlysine/create_connected/assets/25472513/432557f3-02df-486d-94a6-836e0b1762c4) Encased Chain Cogwheel
 An encased chain drive with an additional cogwheel for connectivity
