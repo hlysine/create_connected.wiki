@@ -1,4 +1,4 @@
-> New blocks/items added by Create: Connected. Everything listed here can be disabled via the Feature Toggle. 
+> New blocks/items added by Create: Connected. Most of them can be disabled via the Feature Toggle if you wish.
 
 ## ![encased_chain_cogwheel](https://github.com/hlysine/create_connected/assets/25472513/432557f3-02df-486d-94a6-836e0b1762c4) Encased Chain Cogwheel
 An encased chain drive with an additional cogwheel for connectivity
@@ -53,3 +53,9 @@ A vertical Copycat Step with assisted placement like shafts
 
 ## ![copycat_beam](https://github.com/hlysine/create_connected/assets/25472513/5f12decd-e220-4b91-be0c-ca4ed7fc741d) Copycat Beam
 A centered Copycat Step that can be oriented in all 3 axes with assisted placement like shafts
+
+## ![control_chip](https://github.com/hlysine/create_connected/assets/25472513/0ece76ad-1858-4602-a9ed-c9fb93658539) Control Chip
+A crafting ingredient for the Sequenced Pulse Generator. Cannot be disabled by Feature Toggle, but is rendered useless if Sequenced Pulse Generator is disabled
+
+## ![music_disc_elevator](https://github.com/hlysine/create_connected/assets/25472513/4d6e37a1-08e5-4bd5-a4a4-4ab4c344796c) ![music_disc_interlude](https://github.com/hlysine/create_connected/assets/25472513/3dda9118-1e36-4563-b6f1-54d04e82ca0f) Music Discs
+Some relaxing elevator music to go with your jukebox on contraptions. Same method to obtain as other music discs. Cannot be disabled by Feature Toggle
