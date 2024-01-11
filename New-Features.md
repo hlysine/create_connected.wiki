@@ -34,7 +34,10 @@ A clutch that is only coupled if the input spins in the correct direction as con
 A device that produces immense stress when powered, halting the network by overstressing it
 
 ## ![sequenced_pulse_generator](https://github.com/hlysine/create_connected/assets/25472513/0fcfe97c-b17b-4536-85a1-1c808f335f60) Sequenced Pulse Generator
-A flexible diode that can output precisely-timed redstone pulses according to a configured sequence
+A flexible diode that can output precisely timed redstone pulses according to a configured sequence
+
+## ![linked_transmitter](https://github.com/hlysine/create_connected/assets/25472513/edb1593f-e815-4a36-b0bb-91ae0eb318bf) Linked Transmitter
+A compact Redstone Link that adds wireless redstone to buttons, levers, and linked levers without using extra block space
 
 ## ![item_silo](https://github.com/hlysine/create_connected/assets/25472513/491bef48-15aa-48e9-b4d1-a965ebf0673e) Item Silo
 A vertical item vault
