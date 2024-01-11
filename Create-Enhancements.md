@@ -1,5 +1,32 @@
 > Existing features in Create that are enhanced by Create: Connected. These cannot be disabled, but are very non-intrusive.
 
+## ![jukebox](https://github.com/hlysine/create_connected/assets/25472513/60240f67-f66d-4eb4-a444-3eb7bf4614a0) Blocks on Contraptions
+
+Some vanilla blocks now function on contraptions:
+
+- Jukebox
+  - Swap discs on contraptions
+  - Play/stop automatically when a train/elevator moves
+  - Controlled by Contraption Control
+- Note Block
+  - Tune on contraptions
+  - Play automatically when a train/elevator moves
+  - Controlled by Contraption Control
+- Crafting Table
+  - Open GUI on contraptions
+- Stonecutter
+  - Open GUI on contraptions
+- Grindstone
+  - Open GUI and drop XP on contraptions
+- Smithing Table
+  - Open GUI on contraptions
+- Loom
+  - Open GUI on contraptions
+- Cartography Table
+  - Open GUI on contraptions
+
+![Vanilla blocks on trains](https://github.com/hlysine/create_connected/assets/25472513/31d7c32e-0cc1-4238-a220-315d8269810f)
+
 ## ![attribute_filter](https://github.com/hlysine/create_connected/assets/25472513/f4b353b2-efd6-472b-8630-a21fe58dfb9e) Item Attributes
 
 New item attributes for the Attribute Filter, in addition to those already in Create
