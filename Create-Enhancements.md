@@ -42,3 +42,7 @@ New instructions for the Sequenced Gearshift
 - Turn for time
 
 ![sequenced_gearshift_menu](https://github.com/hlysine/create_connected/assets/25472513/d8030823-5f80-4ccd-9dc5-3f769ff2a50c)
+
+## ![brass_hand](https://github.com/hlysine/create_connected/assets/25472513/548c6bb6-2a26-438c-b93f-e033348b9103) Fix for remaining items in manual application
+
+A small fix for manual item application recipes where the remaining item, if any, is returned to your hand. For example, an empty bucket is returned if you use a lava bucket in an item application recipe.
