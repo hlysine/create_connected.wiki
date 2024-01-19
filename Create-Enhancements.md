@@ -40,8 +40,9 @@ New item attributes for the Attribute Filter, in addition to those already in Cr
 New instructions for the Sequenced Gearshift
 - Turn until new redstone pulse
 - Turn for time
+- Restart whole sequence
 
-![sequenced_gearshift_menu](https://github.com/hlysine/create_connected/assets/25472513/d8030823-5f80-4ccd-9dc5-3f769ff2a50c)
+![Sequenced gearshift menu](https://github.com/hlysine/create_connected/assets/25472513/231f67e0-7065-42f2-bd8d-45c290bc1ce0)
 
 ## ![brass_hand](https://github.com/hlysine/create_connected/assets/25472513/548c6bb6-2a26-438c-b93f-e033348b9103) Fix for remaining items in manual application
 
