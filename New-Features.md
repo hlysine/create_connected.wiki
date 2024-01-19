@@ -21,7 +21,7 @@ A gearbox where the rotation direction of all 4 sides are independently configur
 ## ![shear_pin](https://github.com/hlysine/create_connected/assets/25472513/b268bc76-1c0e-4060-9750-6bdc2c5fc374) Shear Pin
 An early-game, single-use connector that breaks when the network is overstressed
 
-## ![overstress_clutch](https://github.com/hlysine/create_connected/assets/25472513/1d906deb-4af5-4447-869d-d013c3c7bdc4) Overstress Clutch
+## ![overstress_clutch](https://github.com/hlysine/create_connected/assets/25472513/17531cf9-e4f2-4343-8f03-6c0abfc22d69) Overstress Clutch
 A clutch that uncouples after a set delay when the network is overstressed. Can be reset with a wrench
 
 ## ![centrifugal_clutch](https://github.com/hlysine/create_connected/assets/25472513/fd9971f3-fd3b-4bbb-896f-ca5b7ec44996) Centrifugal Clutch
