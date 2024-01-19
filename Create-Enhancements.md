@@ -42,7 +42,8 @@ New instructions for the Sequenced Gearshift
 - Turn for time
 - Restart whole sequence
 
-![Sequenced gearshift menu](https://github.com/hlysine/create_connected/assets/25472513/231f67e0-7065-42f2-bd8d-45c290bc1ce0)
+![sequenced_gearshift_menu](https://github.com/hlysine/create_connected/assets/25472513/a82df57f-5869-4bab-b84f-7d59f8f0ee7c)
+
 
 ## ![brass_hand](https://github.com/hlysine/create_connected/assets/25472513/548c6bb6-2a26-438c-b93f-e033348b9103) Fix for remaining items in manual application
 
