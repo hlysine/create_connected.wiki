@@ -25,7 +25,7 @@ It works similarly to Create's system, with the only exception being the Brake, 
 
 ## Schematics in Sub-folders
 
-The `Schematics Nesting Depth` config allows you to control this feature. The default is 5, which means schematics nested in up to 5 layers of sub-folders will be accessible in-game. Changing this to 0 reverts to base Create behavior.
+The `Schematics Nesting Depth` config allows you to control [this feature](https://github.com/hlysine/create_connected/wiki/Create-Enhancements#-schematics-in-sub-folders). The default is 5, which means schematics nested in up to 5 layers of sub-folders will be accessible in-game. Changing this to 0 reverts to base Create behavior.
 
 ![schematics nesting depth](https://github.com/hlysine/create_connected/assets/25472513/d1a14424-4023-4db4-b4e9-0ecfdf410ef1)
 
