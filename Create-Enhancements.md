@@ -27,6 +27,12 @@ Some vanilla blocks now function on contraptions:
 
 ![Vanilla blocks on trains](https://github.com/hlysine/create_connected/assets/25472513/31d7c32e-0cc1-4238-a220-315d8269810f)
 
+## ![schematic_and_quill](https://github.com/hlysine/create_connected/assets/25472513/246192bd-9a13-4d72-ab35-5913a2334aec) Schematics in Sub-folders
+
+You can now organize your schematics within sub-folders and preserve this structure while uploading your schematics to servers.
+
+![Schematics in sub-folders](https://github.com/hlysine/create_connected/assets/25472513/4a9bdc35-d5e9-446d-b0a6-f78f53475ca3)
+
 ## ![attribute_filter](https://github.com/hlysine/create_connected/assets/25472513/f4b353b2-efd6-472b-8630-a21fe58dfb9e) Item Attributes
 
 New item attributes for the Attribute Filter, in addition to those already in Create
