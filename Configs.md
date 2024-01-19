@@ -22,3 +22,15 @@ This is a set of server configs that allows you to configure the stress values o
 ![stress_config](https://github.com/hlysine/create_connected/assets/25472513/4fcbb442-20fd-4a50-a21d-5141bf89b44d)
 
 It works similarly to Create's system, with the only exception being the Brake, which has another stress config called the "active stress". The Brake uses the active stress value when it is powered, and the default stress value when it is not. Whichever value is higher will determine when the Brake considers itself as "braking", hence handling particles and advancements accordingly.
+
+## Schematics in Sub-folders
+
+The `Schematics Nesting Depth` config allows you to control this feature. The default is 5, which means schematics nested in up to 5 layers of sub-folders will be accessible in-game. Changing this to 0 reverts to base Create behavior.
+
+![schematics nesting depth](https://github.com/hlysine/create_connected/assets/25472513/d1a14424-4023-4db4-b4e9-0ecfdf410ef1)
+
+## Crafting Remaining Item Fix for Manual Application Recipes
+
+Controls whether [this small fix](https://github.com/hlysine/create_connected/wiki/Create-Enhancements#-fix-for-remaining-items-in-manual-application) is enabled on the server.
+
+![application remaining item fix](https://github.com/hlysine/create_connected/assets/25472513/1920afa8-8133-4fdb-b913-36fb519ea1a0)
