@@ -46,7 +46,7 @@ A vertical item vault
 A series of blocks that trap liquid/fire for safe and dedicated bulk processing
 
 ## ![copycat_slab](https://github.com/hlysine/create_connected/assets/25472513/dda35fc3-a4ea-4afe-a18d-9058ce74cdb8) Copycat Slab
-Slab-shaped copycat that has double slab variants and can also be placed vertically
+A slab-shaped copycat that has double slab variants and can also be placed vertically
 
 ## ![copycat_block](https://github.com/hlysine/create_connected/assets/25472513/736ee400-9ed0-4e4e-8f24-0149f996df8a) Copycat Block
 Clones a block while ignoring its placement rules (such as placing coral blocks above water)
@@ -56,6 +56,27 @@ A vertical Copycat Step with assisted placement like shafts
 
 ## ![copycat_beam](https://github.com/hlysine/create_connected/assets/25472513/5f12decd-e220-4b91-be0c-ca4ed7fc741d) Copycat Beam
 A centered Copycat Step that can be oriented in all 3 axes with assisted placement like shafts
+
+## ![copycat_stairs](https://github.com/hlysine/create_connected/assets/25472513/9dfe1624-ee21-4c5b-8310-1d11ab712baf) Copycat Stairs
+A stairs-shaped copycat that supports all stairs variants. Connected textures may be buggy due to copycat limitations.
+
+## ![copycat_fence](https://github.com/hlysine/create_connected/assets/25472513/c30e26e3-87b8-45d2-b060-10b4650eca78) Copycat Fence
+A fence-shaped copycat that can connect to all other types of fences.
+
+## ![copycat_fence_gate](https://github.com/hlysine/create_connected/assets/25472513/d394a653-0867-4835-8f1b-74cf771b1824) Copycat Fence Gate
+A copycat in the shape of a fence gate that inherits all the quirks of fence gates.
+
+## ![copycat_wall](https://github.com/hlysine/create_connected/assets/25472513/8fb3ce11-8ab5-427e-8a7a-14986f361d4f) Copycat Wall
+A wall-shaped copycat that inherits all the quirks of walls.
+
+## ![copycat_board](https://github.com/hlysine/create_connected/assets/25472513/1fe7f1d8-b3f6-410b-bc0e-ae899d8617f7) Copycat Board
+A versatile and thin copycat panel that can be placed on all sides of a block. Multiple boards can be placed in a single block space, and the hitbox updates accordingly. May not work well with translucent textures.
+
+## ![copycat_box](https://github.com/hlysine/create_connected/assets/25472513/5a4479e3-4e2e-4b34-a98a-b88ffec206f1) Copycat Box
+Copycat boards that are pre-assembled into a box for convenient placement. Sneak-right-click with a wrench to remove the sides.
+
+## ![copycat_catwalk](https://github.com/hlysine/create_connected/assets/25472513/01b7eea6-b2b1-4b26-8143-e2f9624f69db) Copycat Catwalk
+Copycat boards that are pre-assembled into a catwalk for convenient placement. Sneak-right-click with a wrench to remove the sides.
 
 ## ![bamboo_window](https://github.com/hlysine/create_connected/assets/25472513/ed33647d-1326-4fb6-b211-7d415e1b1414) ![cherry_window](https://github.com/hlysine/create_connected/assets/25472513/d76c954d-966b-4477-b20a-99e9390a2349) Bamboo/Cherry Window and Window Pane
 The missing pieces in Create's windows collection in 1.20.1.
