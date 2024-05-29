@@ -29,6 +29,24 @@ The `Schematics Nesting Depth` config allows you to control [this feature](https
 
 ![schematics nesting depth](https://github.com/hlysine/create_connected/assets/25472513/d1a14424-4023-4db4-b4e9-0ecfdf410ef1)
 
+## Fluid Vessel Boiler Efficiency
+
+Configures the heat level required and stress output of Fluid Vessels when compared to Fluid Tanks. Due to Fluid Vessels having more block spaces beneath for heat sources, the efficiency of these boilers is nerfed by default. You may set the stress output to 0 for an aesthetics-only boiler.
+
+![fluid vessel boiler efficiency](https://github.com/hlysine/create_connected/assets/25472513/7c86c49c-8f70-4232-9347-7abca34d45e8)
+
+## Automatic Copycat Migration
+
+Configures whether Create: Connected automatically migrates copycats to Create: Copycats+ variants when both mods are installed. The conditions for copycats to migrate are:
+
+- The block is from create: connected (its block ID starts with `create_connected:`)
+- The corresponding block feature is enabled in copycats+
+- The block has an active block entity (which means the block either has a copied material, or you have interacted with the block by walking over it, punching it, placing it, etc)
+- The block is in a loaded chunk
+- The block is not assembled on a contraption
+
+![copycats automatic migration](https://github.com/hlysine/create_connected/assets/25472513/e396ae86-b444-4096-a15d-e5803dab6272)
+
 ## Crafting Remaining Item Fix for Manual Application Recipes
 
 Controls whether [this small fix](https://github.com/hlysine/create_connected/wiki/Create-Enhancements#-fix-for-remaining-items-in-manual-application) is enabled on the server.
