@@ -33,6 +33,10 @@ The `Schematics Nesting Depth` config allows you to control [this feature](https
 
 Configures the heat level required and stress output of Fluid Vessels when compared to Fluid Tanks. Due to Fluid Vessels having more block spaces beneath for heat sources, the efficiency of these boilers is nerfed by default. You may set the stress output to 0 for an aesthetics-only boiler, or cap the boiler at level 9 to avoid abusing additional heating space for max-level boilers.
 
+- `Vessel Boiler Stress Multiplier` modifies the final stress output. A lower value means it is less efficient than fluid tanks.
+- `Vessel Heat Multiplier` modifies the heat level of fluid vessel boilers. A lower value means you need more burners to reach the same heat level.
+- `Vessel Max Level` applies a limit to the max boiler level achievable by fluid vessel boilers. The limit will be visualized in the goggle UI.
+
 ![boiler level cap](https://github.com/hlysine/create_connected/assets/25472513/e360c03b-9364-4c3c-ae89-967d38f1bb33)
 
 ![fluid vessel boiler efficiency](https://github.com/hlysine/create_connected/assets/25472513/319a7076-6311-40aa-b683-5f7534292222)
