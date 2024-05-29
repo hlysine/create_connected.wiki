@@ -3,6 +3,9 @@
 ## ![encased_chain_cogwheel](https://github.com/hlysine/create_connected/assets/25472513/432557f3-02df-486d-94a6-836e0b1762c4) Encased Chain Cogwheel
 An encased chain drive with an additional cogwheel for connectivity
 
+## ![crank_wheel](https://github.com/hlysine/create_connected/assets/25472513/36c28f61-423b-493e-943b-534a4d4bcd39) ![large_crank_wheel](https://github.com/hlysine/create_connected/assets/25472513/c4b94676-4ec0-46de-8a15-317c1689aa57) Small/Large Crank Wheels
+Hand cranks with a cogwheel installed. Handy for gear ratios and tight spaces
+
 ## ![inverted_clutch](https://github.com/hlysine/create_connected/assets/25472513/b8056d92-dc33-4dd3-9bbf-4e7dcdf0a689) Inverted Clutch
 A clutch that is uncoupled unless powered
 
@@ -42,8 +45,14 @@ A compact Redstone Link that adds wireless redstone to buttons, levers, and link
 ## ![item_silo](https://github.com/hlysine/create_connected/assets/25472513/491bef48-15aa-48e9-b4d1-a965ebf0673e) Item Silo
 A vertical item vault
 
-## ![empty_fan_catalyst](https://github.com/hlysine/create_connected/assets/25472513/871b1ee6-33c6-4102-80ed-3670641a8d33) Fan Blasting/Smoking/Washing/Haunting Catalysts
-A series of blocks that trap liquid/fire for safe and dedicated bulk processing
+## ![fluid_vessel](https://github.com/hlysine/create_connected/assets/25472513/aeebc30a-ea8c-4aaa-b80c-36993ea7b5d5) ![creative_fluid_vessel](https://github.com/hlysine/create_connected/assets/25472513/80ad7d61-731e-494d-a334-d59215874aa3) Fluid Vessel
+A horizontal fluid tank
+- Can be turned into a boiler with reduced efficiency. Customize efficiency via server configs
+- Cycle through multiple window shapes using a wrench
+- Creative mode variant also available
+
+## ![empty_fan_catalyst](https://github.com/hlysine/create_connected/assets/25472513/871b1ee6-33c6-4102-80ed-3670641a8d33) Fan Blasting/Smoking/Washing/Haunting/Freezing Catalysts
+A series of blocks that trap liquid/fire for safe and dedicated bulk processing. Note that the Fan Freezing Catalyst is only useful when you have a mod which supports bulk freezing
 
 ## ![copycat_slab](https://github.com/hlysine/create_connected/assets/25472513/dda35fc3-a4ea-4afe-a18d-9058ce74cdb8) Copycat Slab
 A slab-shaped copycat that has double slab variants and can also be placed vertically
