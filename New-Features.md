@@ -51,8 +51,17 @@ A horizontal fluid tank
 - Cycle through multiple window shapes using a wrench
 - Creative mode variant also available
 
-## ![empty_fan_catalyst](https://github.com/hlysine/create_connected/assets/25472513/871b1ee6-33c6-4102-80ed-3670641a8d33) Fan Blasting/Smoking/Washing/Haunting/Freezing Catalysts
-A series of blocks that trap liquid/fire for safe and dedicated bulk processing. Note that the Fan Freezing Catalyst is only useful when you have a mod which supports bulk freezing
+## ![inventory_access_port](https://github.com/user-attachments/assets/22356865-f1af-475c-80f9-ab775926a460) Inventory Access Port
+Attach to any inventory to expand its surface area. Great for access in tight spaces and smart setups with threshold switches.
+
+## ![inventory_bridge](https://github.com/user-attachments/assets/60382812-0859-4a47-bbd1-88a9ececed30) Inventory Bridge
+Provides an interface to access two inventories simultaneously. Also comes with filter slots to quickly sort incoming items.
+
+## ![empty_fan_catalyst](https://github.com/hlysine/create_connected/assets/25472513/871b1ee6-33c6-4102-80ed-3670641a8d33) Fan Blasting/Smoking/Washing/Haunting Catalysts
+A series of blocks that trap liquid/fire for safe and dedicated bulk processing.
+
+## ![fan_freezing_catalyst](https://github.com/user-attachments/assets/5fb53ff5-6bf2-4005-9caf-68df3c9df1a1) ![fan_sanding_catalyst](https://github.com/user-attachments/assets/5cb15a91-de17-47fb-91af-a065080f116d) ![fan_seething_catalyst](https://github.com/user-attachments/assets/d5da4d02-d581-450d-b4d4-2250038498e2) Fan Freezing/Sanding/Seething Catalysts
+Catalysts for compatibility with other mods that add new bulk processing methods, namely Create: Garnished and Create: Dreams and Desires.
 
 ## ![copycat_slab](https://github.com/hlysine/create_connected/assets/25472513/dda35fc3-a4ea-4afe-a18d-9058ce74cdb8) Copycat Slab
 A slab-shaped copycat that has double slab variants and can also be placed vertically
