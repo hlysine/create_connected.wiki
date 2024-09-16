@@ -15,6 +15,10 @@ When you disable a feature:
 
 **Remember to RESTART after you enable/disable features**
 
+You can also bulk disable an entire category of features:
+
+![feature_categories](https://github.com/user-attachments/assets/a201df86-270c-487f-bb5d-5146d8db3424)
+
 ## Stress Configs
 
 This is a set of server configs that allows you to configure the stress values of every kinetic component added by this mod.
