@@ -96,8 +96,8 @@ Copycat boards that are pre-assembled into a box for convenient placement. Sneak
 ## ![copycat_catwalk](https://github.com/hlysine/create_connected/assets/25472513/1cab88d4-a4fc-450d-90a7-e0104e863a88) Copycat Catwalk
 Copycat boards that are pre-assembled into a catwalk for convenient placement. Sneak-right-click with a wrench to remove the sides.
 
-## ![bamboo_window](https://github.com/hlysine/create_connected/assets/25472513/ed33647d-1326-4fb6-b211-7d415e1b1414) ![cherry_window](https://github.com/hlysine/create_connected/assets/25472513/d76c954d-966b-4477-b20a-99e9390a2349) Bamboo/Cherry Window and Window Pane
-The missing pieces in Create's windows collection in 1.20.1.
+## ![bamboo_window](https://github.com/hlysine/create_connected/assets/25472513/ed33647d-1326-4fb6-b211-7d415e1b1414) ![cherry_window](https://github.com/hlysine/create_connected/assets/25472513/d76c954d-966b-4477-b20a-99e9390a2349) ~~Bamboo/Cherry Window and Window Pane~~
+**[REMOVED in v1.0.0]** The missing pieces in Create's windows collection in 1.20.1.
 
 ## ![control_chip](https://github.com/hlysine/create_connected/assets/25472513/0ece76ad-1858-4602-a9ed-c9fb93658539) Control Chip
 A crafting ingredient for the Sequenced Pulse Generator. Cannot be disabled by Feature Toggle, but is rendered useless if Sequenced Pulse Generator is disabled
