@@ -21,6 +21,9 @@ A gearbox with shafts on all 6 sides. Conceptually uses the same internal mechan
 ## ![brass_gearbox](https://github.com/hlysine/create_connected/assets/25472513/df2ff047-027e-4d2e-a05f-6f9951f129b6) Brass Gearbox
 A gearbox where the rotation direction of all 4 sides are independently configurable
 
+## ![cross_connector](https://github.com/user-attachments/assets/e099e1aa-7e06-43e7-a33a-a906dd706336) Cross Connector
+Relays rotation in two directions independently
+
 ## ![shear_pin](https://github.com/hlysine/create_connected/assets/25472513/b268bc76-1c0e-4060-9750-6bdc2c5fc374) Shear Pin
 An early-game, single-use connector that breaks when the network is overstressed
 
@@ -36,11 +39,20 @@ A clutch that is only coupled if the input spins in the correct direction as con
 ## ![brake](https://github.com/hlysine/create_connected/assets/25472513/1007b936-b329-49fb-8dc0-8250ef8ce25d) Brake
 A device that produces immense stress when powered, halting the network by overstressing it
 
+## ![kinetic_battery](https://github.com/user-attachments/assets/02d33d98-ac20-4629-8993-149fe1123d24) ![charged_kinetic_battery](https://github.com/user-attachments/assets/33b5ac7d-7e27-44b1-ada9-b70a21324be6) Kinetic Battery
+Stores kinetic stress for later use. Retains charge in item form to enable long-distance energy transport. Battery capacity, RPM at discharge and stress impact values are all configurable
+
+## ![kinetic_bridge](https://github.com/user-attachments/assets/c4996f1a-ca28-4164-886a-a872073fc80c) Kinetic Bridge
+Transfer stress capacity from one network to another while keeping the networks separate. Guarantees that the source network will not be affected when the destination network is overstressed
+
 ## ![sequenced_pulse_generator](https://github.com/hlysine/create_connected/assets/25472513/0fcfe97c-b17b-4536-85a1-1c808f335f60) Sequenced Pulse Generator
 A flexible diode that can output precisely timed redstone pulses according to a configured sequence
 
 ## ![linked_transmitter](https://github.com/hlysine/create_connected/assets/25472513/edb1593f-e815-4a36-b0bb-91ae0eb318bf) Linked Transmitter
 A compact Redstone Link that adds wireless redstone to buttons, levers, and linked levers without using extra block space
+
+## ![redstone_link_wildcard](https://github.com/user-attachments/assets/6c81752e-1024-4685-84d1-c3947e6d26b6) Redstone Link Wildcard
+Assign this item to a redstone link frequency slot to match any item in that slot, including air. Having two wildcards in one frequency is disallowed by default due to the potential for lag and griefing, but it can be enabled in server configs
 
 ## ![item_silo](https://github.com/hlysine/create_connected/assets/25472513/491bef48-15aa-48e9-b4d1-a965ebf0673e) Item Silo
 A vertical item vault
@@ -60,8 +72,16 @@ Provides an interface to access two inventories simultaneously. Also comes with 
 ## ![empty_fan_catalyst](https://github.com/hlysine/create_connected/assets/25472513/871b1ee6-33c6-4102-80ed-3670641a8d33) Fan Blasting/Smoking/Washing/Haunting Catalysts
 A series of blocks that trap liquid/fire for safe and dedicated bulk processing.
 
-## ![fan_freezing_catalyst](https://github.com/user-attachments/assets/5fb53ff5-6bf2-4005-9caf-68df3c9df1a1) ![fan_sanding_catalyst](https://github.com/user-attachments/assets/5cb15a91-de17-47fb-91af-a065080f116d) ![fan_seething_catalyst](https://github.com/user-attachments/assets/d5da4d02-d581-450d-b4d4-2250038498e2) Fan Freezing/Sanding/Seething Catalysts
-Catalysts for compatibility with other mods that add new bulk processing methods, namely Create: Garnished and Create: Dreams and Desires.
+## ![fan_freezing_catalyst](https://github.com/user-attachments/assets/5fb53ff5-6bf2-4005-9caf-68df3c9df1a1) ![fan_sanding_catalyst](https://github.com/user-attachments/assets/5cb15a91-de17-47fb-91af-a065080f116d) ![fan_seething_catalyst](https://github.com/user-attachments/assets/d5da4d02-d581-450d-b4d4-2250038498e2) ![fan_ending_catalyst](https://github.com/user-attachments/assets/ebacf2c6-2639-45da-a635-ba421c332e92) ![fan_enriched_catalyst](https://github.com/user-attachments/assets/0d44f0d4-416d-4294-8407-25eb5bc3039a) Fan Freezing/Sanding/Seething/Ending/Enriched Catalysts
+Catalysts for compatibility with other mods that add new bulk processing methods. This includes:
+
+- Create: Garnished
+- Create: Dreams and Desires
+- Create: Dragons Plus
+- Create: Nuclear
+- Create: Henry
+
+These catalysts are only accessible when the corresponding mod is installed. Forcefully obtaining these blocks with commands may result in broken textures due to missing modded blocks
 
 ## ![copycat_slab](https://github.com/hlysine/create_connected/assets/25472513/dda35fc3-a4ea-4afe-a18d-9058ce74cdb8) Copycat Slab
 A slab-shaped copycat that has double slab variants and can also be placed vertically
