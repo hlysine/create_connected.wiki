@@ -45,13 +45,13 @@ Stores kinetic stress for later use. Retains charge in item form to enable long-
 ## ![kinetic_bridge](https://github.com/user-attachments/assets/c4996f1a-ca28-4164-886a-a872073fc80c) Kinetic Bridge
 Transfer stress capacity from one network to another while keeping the networks separate. Guarantees that the source network will not be affected when the destination network is overstressed
 
-## ![sequenced_pulse_generator](https://github.com/hlysine/create_connected/assets/25472513/0fcfe97c-b17b-4536-85a1-1c808f335f60) Sequenced Pulse Generator
+## ![sequenced_pulse_generator](https://github.com/user-attachments/assets/20c675f8-7275-47f4-ab45-d0fb3b3150b5) Sequenced Pulse Generator 
 A flexible diode that can output precisely timed redstone pulses according to a configured sequence
 
-## ![linked_transmitter](https://github.com/hlysine/create_connected/assets/25472513/edb1593f-e815-4a36-b0bb-91ae0eb318bf) Linked Transmitter
+## ![linked_transmitter](https://github.com/user-attachments/assets/26673077-7a84-4f8f-9eab-e2950c0233ae) Linked Transmitter
 A compact Redstone Link that adds wireless redstone to buttons, levers, and linked levers without using extra block space
 
-## ![redstone_link_wildcard](https://github.com/user-attachments/assets/6c81752e-1024-4685-84d1-c3947e6d26b6) Redstone Link Wildcard
+## ![redstone_link_wildcard](https://github.com/user-attachments/assets/01afeba3-be59-48fc-9be8-32a500ac4a6d) Redstone Link Wildcard
 Assign this item to a redstone link frequency slot to match any item in that slot, including air. Having two wildcards in one frequency is disallowed by default due to the potential for lag and griefing, but it can be enabled in server configs
 
 ## ![item_silo](https://github.com/hlysine/create_connected/assets/25472513/491bef48-15aa-48e9-b4d1-a965ebf0673e) Item Silo
@@ -72,7 +72,7 @@ Provides an interface to access two inventories simultaneously. Also comes with 
 ## ![empty_fan_catalyst](https://github.com/hlysine/create_connected/assets/25472513/871b1ee6-33c6-4102-80ed-3670641a8d33) Fan Blasting/Smoking/Washing/Haunting Catalysts
 A series of blocks that trap liquid/fire for safe and dedicated bulk processing.
 
-## ![fan_freezing_catalyst](https://github.com/user-attachments/assets/5fb53ff5-6bf2-4005-9caf-68df3c9df1a1) ![fan_sanding_catalyst](https://github.com/user-attachments/assets/5cb15a91-de17-47fb-91af-a065080f116d) ![fan_seething_catalyst](https://github.com/user-attachments/assets/d5da4d02-d581-450d-b4d4-2250038498e2) ![fan_ending_catalyst_dragons_breath](https://github.com/user-attachments/assets/ebacf2c6-2639-45da-a635-ba421c332e92) ![fan_ending_catalyst_dragon_head](https://github.com/user-attachments/assets/4c3105e7-5897-4755-9e00-7fca7bdc1763) ![fan_enriched_catalyst](https://github.com/user-attachments/assets/0d44f0d4-416d-4294-8407-25eb5bc3039a) ![fan_withering_catalyst](https://github.com/user-attachments/assets/0c75b5b0-aa4b-4d74-baea-dc125bcebe79) Fan Freezing/Sanding/Seething/Ending/Enriched/Withering Catalysts
+## ![fan_freezing_catalyst](https://github.com/user-attachments/assets/5fb53ff5-6bf2-4005-9caf-68df3c9df1a1) ![fan_sanding_catalyst](https://github.com/user-attachments/assets/5cb15a91-de17-47fb-91af-a065080f116d) ![fan_seething_catalyst](https://github.com/user-attachments/assets/d5da4d02-d581-450d-b4d4-2250038498e2) ![fan_ending_catalyst_dragons_breath](https://github.com/user-attachments/assets/ebacf2c6-2639-45da-a635-ba421c332e92) ![fan_ending_catalyst_dragon_head](https://github.com/user-attachments/assets/4c3105e7-5897-4755-9e00-7fca7bdc1763) ![fan_enriched_catalyst](https://github.com/user-attachments/assets/0d44f0d4-416d-4294-8407-25eb5bc3039a) ![fan_withering_catalyst](https://github.com/user-attachments/assets/0c75b5b0-aa4b-4d74-baea-dc125bcebe79) Fan Freezing/Sanding/Seething/Ending/Enriched/Withering Catalysts and more
 
 Catalysts for compatibility with other mods that add new bulk processing methods. This includes:
 
@@ -81,6 +81,9 @@ Catalysts for compatibility with other mods that add new bulk processing methods
 - Create: Dragons Plus
 - Create: Nuclear
 - Create: Henry
+- Create: More Catalysts (vanilla only)
+- Create: Shimmer
+- Create: Nether Industry
 
 These catalysts are only accessible when the corresponding mod is installed. Forcefully obtaining these blocks with commands may result in broken textures due to missing modded blocks
 
@@ -120,7 +123,7 @@ Copycat boards that are pre-assembled into a catwalk for convenient placement. S
 ## ![bamboo_window](https://github.com/hlysine/create_connected/assets/25472513/ed33647d-1326-4fb6-b211-7d415e1b1414) ![cherry_window](https://github.com/hlysine/create_connected/assets/25472513/d76c954d-966b-4477-b20a-99e9390a2349) ~~Bamboo/Cherry Window and Window Pane~~
 **[REMOVED in v1.0.0]** The missing pieces in Create's windows collection in 1.20.1.
 
-## ![control_chip](https://github.com/hlysine/create_connected/assets/25472513/0ece76ad-1858-4602-a9ed-c9fb93658539) Control Chip
+## ![control_chip](https://github.com/user-attachments/assets/572d3da2-943f-4b9f-80a1-67260a48a11f) Control Chip
 A crafting ingredient for the Sequenced Pulse Generator. Cannot be disabled by Feature Toggle, but is rendered useless if Sequenced Pulse Generator is disabled
 
 ## ![music_disc_elevator](https://github.com/hlysine/create_connected/assets/25472513/4d6e37a1-08e5-4bd5-a4a4-4ab4c344796c) ![music_disc_interlude](https://github.com/hlysine/create_connected/assets/25472513/3dda9118-1e36-4563-b6f1-54d04e82ca0f) Music Discs
