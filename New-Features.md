@@ -69,6 +69,9 @@ Attach to any inventory to expand its surface area. Great for access in tight sp
 ## ![inventory_bridge](https://github.com/user-attachments/assets/60382812-0859-4a47-bbd1-88a9ececed30) Inventory Bridge
 Provides an interface to access two inventories simultaneously. Also comes with filter slots to quickly sort incoming items.
 
+## ![dashboard](https://github.com/user-attachments/assets/44317627-5d24-494d-a923-44167c6f10c4) Dashboard
+A mini-display that can send info to the HUD of players sitting in front
+
 ## ![empty_fan_catalyst](https://github.com/hlysine/create_connected/assets/25472513/871b1ee6-33c6-4102-80ed-3670641a8d33) Fan Blasting/Smoking/Washing/Haunting Catalysts
 A series of blocks that trap liquid/fire for safe and dedicated bulk processing.
 
