@@ -69,6 +69,9 @@ Attach to any inventory to expand its surface area. Great for access in tight sp
 ## ![inventory_bridge](https://github.com/user-attachments/assets/60382812-0859-4a47-bbd1-88a9ececed30) Inventory Bridge
 Provides an interface to access two inventories simultaneously. Also comes with filter slots to quickly sort incoming items.
 
+## ![brass_chute](https://github.com/user-attachments/assets/1526ec68-aedb-4d43-a7bc-79fe2af4a27c) Brass Chute
+The middle ground between a regular chute and a smart chute. Supports diagonal item transport and extracts 64 items at a time.
+
 ## ![dashboard](https://github.com/user-attachments/assets/44317627-5d24-494d-a923-44167c6f10c4) Dashboard
 A mini-display that can send info to the HUD of players sitting in front
 
